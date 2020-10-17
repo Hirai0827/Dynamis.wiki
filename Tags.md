@@ -169,3 +169,18 @@ Dynamisではタグを使用してSDFを構成していきます。
 
 ## minus
 タグの外側で記述されたオブジェクトからタグの内側で記述された形状を切り抜くノードです。
+
+```xml
+<render>
+    <rot axis="y" angle="time * 1.0">
+    <box/>
+    <minus>
+        <translate x="0.5" y="0.5" z="0.5">
+            <box/>
+        </translate>
+    </minus>
+    </rot>
+</render>
+```
+
+<a href="https://gyazo.com/b91f9e5b054cf12bfb34fe3bb9a9eebc"><img src="https://i.gyazo.com/b91f9e5b054cf12bfb34fe3bb9a9eebc.png" alt="Image from Gyazo" width="584"/></a>
