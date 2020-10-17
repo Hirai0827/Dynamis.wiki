@@ -21,6 +21,14 @@ Dynamisではタグを使用してSDFを構成していきます。
 | パラメータ名 | 説明 | 例 |  デフォルト値 |
 | -- | -- | -- | -- |
 | radius| 球体の半径 | radius="0.5" |0.5|
+
+```xml
+<render>
+    <sphere/>
+</render>
+
+```
+<a href="https://gyazo.com/a6b735c7c2c4bd226905eeb8a2d58c72"><img src="https://i.gyazo.com/a6b735c7c2c4bd226905eeb8a2d58c72.png" alt="Image from Gyazo" width="601"/></a>
 ## box
 3次元の直方体を生成するノードです。
 | パラメータ名 | 説明 | 例 |  デフォルト値 |
@@ -28,12 +36,35 @@ Dynamisではタグを使用してSDFを構成していきます。
 | x| x方向の長さ | x="0.5" |1.0|
 | y| y方向の長さ | y="0.5" |1.0|
 | z| z方向の長さ | z="0.5" |1.0|
+
+```xml
+<render>
+    <rot axis="y" angle="0.7">
+        <box x="1.0" y="0.6" z="0.6"/>
+    </rot>
+</render>
+```
+
+<a href="https://gyazo.com/81ed469c5e9bc9cc826ea95aa919d31c"><img src="https://i.gyazo.com/81ed469c5e9bc9cc826ea95aa919d31c.png" alt="Image from Gyazo" width="595"/></a>
+
 ## pillar
 円柱あるいは四角柱を生成するノードです。
 | パラメータ名 | 説明 | 例 |  デフォルト値 |
 | -- | -- | -- | -- |
 | axis | 高さ方向の軸(x,y,z) | axis="x" |x|
 | radius| 球体の半径/四角柱の一辺 | radius="0.5" |0.5|
+
+```
+<render>
+    <translate x = "0.2" y="-0.2">
+        <pillar axis="x" radius="0.05"/>
+        <pillar axis="y" radius="0.05"/>
+        <pillar axis="z" radius="0.05"/>
+    </translate>
+</render>
+```
+<a href="https://gyazo.com/7546db9bd27f05a089b3c7c87103341c"><img src="https://i.gyazo.com/7546db9bd27f05a089b3c7c87103341c.png" alt="Image from Gyazo" width="591"/></a>
+
 ## donut
 トーラス（ドーナツ型）を生成するノードです。
 | パラメータ名 | 説明 | 例 |  デフォルト値 |
@@ -41,6 +72,19 @@ Dynamisではタグを使用してSDFを構成していきます。
 | axis | トーラスの方向（穴の開いている向き） | radius="y" |x|
 | radius | トーラスの大半径 | radius="0.5" |0.5|
 | width | トーラスの小半径 | width="0.5" |0.1|
+
+```xml
+<render>
+    <translate y="-0.25">
+        <donut axis="x"/>
+        <donut axis="y" radius="1."/>
+        <donut axis="z" radius="1.5"/>
+    </translate>
+</render>
+```
+
+<a href="https://gyazo.com/295de6eb8b26a6c89f722943ce6bf561"><img src="https://i.gyazo.com/295de6eb8b26a6c89f722943ce6bf561.png" alt="Image from Gyazo" width="588"/></a>
+
 # トランスフォームノード
 座標系を操作するためのノードです。開始タグ、終了タグのペアとして表現されます。子として内部に記述されたタグ全てに変形操作を適用します。
 ## translate
