@@ -122,6 +122,17 @@ Dynamisではタグを使用してSDFを構成していきます。
 | x(option)| x軸方向の繰り返し単位の大きさ | x="1.5" |1.0|
 | y(option)| y軸方向の繰り返し単位の大きさ | y="1.5" |1.0|
 | z(option)| z軸方向の繰り返し単位の大きさ | z="2.5" |1.0|
+
+```xml
+<render>
+    <fract>
+        <box x="0.2" y="0.2" z="0.2"/>
+    </fract>
+</render>
+```
+
+<a href="https://gyazo.com/c6616a50065195912dd744a8d75435d2"><img src="https://i.gyazo.com/c6616a50065195912dd744a8d75435d2.png" alt="Image from Gyazo" width="556"/></a>
+
 #### notice
 `size`と`x`などが同時に定義されている場合、`size`が優先されます。
 ## abs
