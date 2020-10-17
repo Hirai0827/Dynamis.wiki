@@ -130,5 +130,31 @@ Dynamisではタグを使用してSDFを構成していきます。
 | -- | -- | -- | -- |
 | axis| 対称面("x","y","z","xyz") | axis="xyz" |x|
 
+```xml
+<render>
+    <abs axis="x">
+        <translate x="0.5" y="0.0" z="0.2">
+            <sphere radius="0.3"/>
+        </translate>
+    </abs>
+</render>
+```
+
+<a href="https://gyazo.com/27e7c0fc82e9fd7e19f052782e3083e6"><img src="https://i.gyazo.com/27e7c0fc82e9fd7e19f052782e3083e6.png" alt="Image from Gyazo" width="585"/></a>
+
+```xml
+<render>
+    <rot axis="y" angle="0.8">
+        <abs axis="xyz">
+            <translate x="0.2" y="0.2" z="0.2">
+                <donut axis="z"/>
+            </translate>
+        </abs>
+    </rot>
+</render>
+```
+
+<a href="https://gyazo.com/2b0b6f14283e477ea4cbacdad5796e18"><img src="https://i.gyazo.com/2b0b6f14283e477ea4cbacdad5796e18.png" alt="Image from Gyazo" width="575"/></a>
+
 ## minus
 タグの外側で記述されたオブジェクトからタグの内側で記述された形状を切り抜くノードです。
